@@ -1,1 +1,1 @@
-"""SecureLand State Innovation package."""
+"""SecureLand State Innovation Edition - development package."""
