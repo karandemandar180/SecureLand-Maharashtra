@@ -1,0 +1,14 @@
+# SecureLand Advanced Edition – Maharashtra State Roadmap (67 Modules)
+
+**स्थितीचा अर्थ:** 01–37 = आधीच्या integrated prototype मधील feature/catalogue baseline; काही modules functional prototype तर काही adapter/placeholder. 38–67 = पुढील state-level development backlog; अद्याप implemented असल्याचा दावा नाही.
+
+## 01–37: Integrated prototype baseline
+01 Admin dashboard; 02 Citizen portal; 03 Talathi portal; 04 Tahsildar portal; 05 Land register; 06 Mutation workflow; 07 Grievance management; 08 Document register; 09 Workflow history; 10 Role-based access; 11 Digital forensics adapters; 12 SHA-256 integrity; 13 Hash-linked ledger; 14 Evidence management; 15 Chain of custody; 16 Rule-based risk scoring; 17 Audit trail; 18 Secret-based authentication; 19 PDF reporting; 20 CSV export; 21 JSON export; 22 SQLite backup; 23 Error logging; 24 Unit tests; 25 Integration tests; 26 End-to-end check foundation; 27 Integrity verification; 28 7/12 and 8A adapter placeholder; 29 Property card adapter placeholder; 30 GIS coordinate register; 31 Government API adapter placeholder; 32 Rule-based fraud triage; 33 eSign request queue placeholder; 34 SMS/email queue placeholder; 35 MFA readiness only; 36 PostgreSQL migration readiness only; 37 Backup history/database check.
+
+## 38–67: State-level development backlog
+38 State/district/taluka/village master data; 39 Revenue circle & Sajja hierarchy; 40 Department/office directory; 41 State-wide role and jurisdiction mapping; 42 Delegation/charge handover; 43 Citizen identity verification adapter (approved provider only); 44 Application document checklist; 45 Mutation SLA and escalation engine; 46 Notice generation and service tracking; 47 Hearing/objection scheduling; 48 Party-wise objection register; 49 Case/dispute linkage; 50 Appeal/revision workflow; 51 Court stay/order register; 52 Encumbrance/charge reference register; 53 Duplicate survey/gat anomaly detection; 54 Owner-name variation review; 55 Historical mutation timeline; 56 OCR ingestion pipeline; 57 Marathi/English document extraction; 58 Human-verified entity matching; 59 Map layer/catalogue management; 60 Cadastral parcel geometry integration; 61 GIS topology/overlap checks; 62 Geo-referenced change review; 63 State analytics and district dashboards; 64 Data quality monitoring; 65 API gateway and consent/authorization logging; 66 Security operations monitoring and incident response; 67 Multi-region disaster recovery and audited release management.
+
+## Development gates
+A. Local prototype and schema; B. Role/jurisdiction authorization; C. workflow + test automation; D. official API sandbox with written approval; E. security architecture, encryption, MFA, VAPT and load tests; F. pilot in one district; G. state rollout after departmental approval.
+
+**Do not present backlog items as completed features.** AI risk flags must remain human-reviewed decision support and must never decide ownership or mutation outcomes automatically.

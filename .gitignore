@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.streamlit/secrets.toml
+.env
+*.log
+backups/
+*.db
+*.db-*
+evidence/
+citizen_uploads/
+test_temp/
